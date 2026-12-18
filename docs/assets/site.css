@@ -137,6 +137,9 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.2; color: var(--ink); }
 .side-part { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 16px 0 6px; }
 .side-toc { padding-left: 13px !important; margin: 2px 0 8px !important; }
 .side-toc a { color: var(--muted); font-size: 13.5px; }
+/* Section numbers in a fixed column, so "10.10" lines up with "10.9" and
+   wrapped titles hang under the title, as in the PDF contents. */
+.side-toc a.toc-numbered { display: grid; grid-template-columns: 2.9em 1fr; column-gap: 0.25em; }
 .lecture { flex: 999 1 560px; min-width: 0; max-width: 800px; }
 .crumbs { font-family: var(--sans); font-size: 14px; color: var(--muted); margin: 0 0 8px; }
 .crumbs a { color: var(--muted); }
