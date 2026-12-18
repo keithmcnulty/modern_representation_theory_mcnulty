@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review R1. Review exercises for Part I · Modern Representation Theory</title>
+<meta name="description" content="Review R1 of Modern Representation Theory, Book 1: revision exercises with full solutions for Lectures 1–12">
+<meta name="author" content="Keith McNulty">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400;1,8..60,600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<link rel="stylesheet" href="../assets/site.css">
+<script defer src="../assets/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <nav class="site-nav" aria-label="Main">
+    <a class="brand" href="../index.html"><svg class="logo" width="28" height="28" viewBox="0 0 96 96" aria-hidden="true"><rect x="0" y="0" width="30" height="30" fill="#16213E"/><rect x="33" y="0" width="30" height="30" fill="#16213E"/><rect x="66" y="0" width="30" height="30" fill="#16213E"/><rect x="0" y="33" width="30" height="30" fill="#E0A526"/><rect x="33" y="33" width="30" height="30" fill="#E0A526"/><rect x="0" y="66" width="30" height="30" fill="#1C7C7A"/></svg><span>Modern Representation Theory</span></a>
+    <div class="nav-links"><a href="../book1/index.html" aria-current="page">Book 1</a><a href="../book2/index.html">Book 2</a><a href="../downloads.html">Downloads</a><a href="../about.html">About</a><a href="../rights.html">Rights</a></div>
+  </nav>
+</header>
+<div class="layout">
+<details class="sidebar-toggle" open><summary>Contents of Book 1</summary>
+<nav class="sidebar" aria-label="Book 1 contents">
+<p class="side-part">Part I · Foundations</p><ul>
+<li class="drafted"><a href="lec01.html">1. Symmetry made linear</a></li>
+<li class="drafted"><a href="lec02.html">2. Complete reducibility</a></li>
+<li class="drafted"><a href="lec03.html">3. Schur&#x27;s lemma and the group algebra</a></li>
+<li class="drafted"><a href="lec04.html">4. Characters</a></li>
+<li class="drafted"><a href="lec05.html">5. Character tables</a></li>
+<li class="drafted"><a href="lec06.html">6. Induction and restriction</a></li>
+<li class="drafted"><a href="lec07.html">7. The symmetric group I</a></li>
+<li class="drafted"><a href="lec08.html">8. The symmetric group II</a></li>
+<li class="drafted"><a href="lec09.html">9. Symmetric functions</a></li>
+<li class="drafted"><a href="lec10.html">10. Compact groups and physics</a></li>
+<li class="drafted"><a href="lec11.html">11. The Lie algebra sl₂</a></li>
+<li class="drafted"><a href="lec12.html">12. Applications</a></li>
+<li class="current"><a href="review1.html" aria-current="page">R1. Review exercises for Part I</a>
+<ul class="side-toc">
+<li><a href="#sec-R1-1">R1.1 Exercises</a></li>
+</ul>
+</li>
+</ul>
+<p class="side-part">Part II · The core theory</p><ul>
+<li class="drafted"><a href="lec13.html">13. Semisimple algebras</a></li>
+<li class="drafted"><a href="lec14.html">14. Modular representations I</a></li>
+<li class="drafted"><a href="lec15.html">15. Modular representations II</a></li>
+<li class="drafted"><a href="lec16.html">16. Lie algebras and root systems</a></li>
+<li class="drafted"><a href="lec17.html">17. Highest weight theory</a></li>
+<li class="drafted"><a href="lec18.html">18. Category O</a></li>
+<li class="drafted"><a href="lec19.html">19. Schur–Weyl duality</a></li>
+<li class="drafted"><a href="lec20.html">20. Littlewood–Richardson and crystals</a></li>
+<li class="drafted"><a href="lec21.html">21. Quivers</a></li>
+<li class="drafted"><a href="lec22.html">22. Algebraic groups</a></li>
+<li class="drafted"><a href="lec23.html">23. Flag varieties and Schubert calculus</a></li>
+<li class="drafted"><a href="lec24.html">24. Hecke algebras and Kazhdan–Lusztig polynomials</a></li>
+<li class="drafted"><a href="lec25.html">25. Finite groups of Lie type</a></li>
+<li class="drafted"><a href="lec26.html">26. Real and p-adic groups</a></li>
+<li class="drafted"><a href="lec27.html">27. Quantum groups</a></li>
+<li class="drafted"><a href="lec28.html">28. Kac–Moody and affine algebras</a></li>
+</ul>
+</nav></details>
+<main id="content" class="lecture">
+<p class="crumbs"><a href="index.html">Book 1</a> › Part I › Review R1</p>
+<h1>Review exercises for Part I</h1>
+
+<div class="downloads">
+<a class="button" href="../pdf/book1-review1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Review R1 (PDF, 6 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+</div>
+<article class="lecture-body">
+<p>These exercises mix the ideas of Lectures 1–12 and are meant for revision at the end of Part I. They are labelled by level in the same way as the exercises in the lectures. Each exercise has a full solution, which you can open below it.</p>
+<h2 id="sec-R1-1"><span class="secnum">R1.1</span> Exercises</h2>
+<div class="env env-exercise" id="ex-R1-1">
+<p><span class="env-head"><span class="env-name">Exercise R1.1</span> <span class="level">Knowledge</span></span> (Lectures 1 and 2.) Let <span class="math inline">\rho \colon \mathbb{Z}\to \mathrm{GL}_2(\mathbb{C})</span>, <span class="math inline">\rho(m) = \begin{pmatrix} 1 &amp; m \\ 0 &amp; 1 \end{pmatrix}</span>. Show that <span class="math inline">\rho</span> is a representation with exactly one one-dimensional subrepresentation, so it is not completely reducible. Which hypothesis of Maschke’s theorem fails? Show that the same matrices define a representation of the finite group <span class="math inline">\mathbb{Z}/p</span> over <span class="math inline">\mathbb{F}_p</span>, and explain why this does not contradict Maschke’s theorem either.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p><span class="math inline">\rho(m)\rho(m&#39;) = \rho(m + m&#39;)</span>, so <span class="math inline">\rho</span> is a representation. A one-dimensional subrepresentation is spanned by a common eigenvector of all <span class="math inline">\rho(m)</span>. The only eigenvalue of <span class="math inline">\rho(1)</span> is <span class="math inline">1</span>, with eigenspace <span class="math inline">\mathbb{C}e_1</span>. So <span class="math inline">\mathbb{C}e_1</span> is the only invariant line, it has no invariant complement, and <span class="math inline">\rho</span> is not completely reducible. Maschke’s theorem needs a finite group, so that one can average; <span class="math inline">\mathbb{Z}</span> is infinite. Over <span class="math inline">\mathbb{F}_p</span>, <span class="math inline">\rho(p) = \begin{pmatrix} 1 &amp; p \\ 0 &amp; 1 \end{pmatrix} = I</span>, so <span class="math inline">\rho</span> factors through <span class="math inline">\mathbb{Z}/p</span>, and the same argument shows it is not completely reducible. Here the group is finite but the characteristic divides <span class="math inline">|G| = p</span>, so averaging (division by <span class="math inline">p</span>) is impossible.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-2">
+<p><span class="env-head"><span class="env-name">Exercise R1.2</span> <span class="level">Knowledge</span></span> (Lectures 1 and 12.) Write the group determinant of <span class="math inline">\mathbb{Z}/3</span> as the determinant of a <span class="math inline">3 \times 3</span> circulant matrix in variables <span class="math inline">x_0, x_1, x_2</span>, and use the formula <span class="math inline">\det M = \prod_k \hat c(k)</span> for circulant matrices (an exercise in Lecture 12) to factorise it into linear factors. What do the factors correspond to?</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>The group matrix is <span class="math inline">(x_{i-j})_{i,j}</span>, a circulant with <span class="math inline">c(l) = x_l</span>, so its determinant is <span class="math inline">x_0^3 + x_1^3 + x_2^3 - 3x_0x_1x_2 = \prod_{k=0}^2 (x_0 + \omega^k x_1 + \omega^{2k}x_2)</span>, <span class="math inline">\omega = e^{2\pi i/3}</span>. The factors are the Fourier transforms <span class="math inline">\hat c(k)</span>, one for each of the three irreducible (one-dimensional) representations, as Frobenius’s factorisation of the group determinant predicts: each irreducible factor occurs with multiplicity equal to its degree, here <span class="math inline">1</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-3">
+<p><span class="env-head"><span class="env-name">Exercise R1.3</span> <span class="level">Understanding</span></span> (Lectures 3 and 4.) Let <span class="math inline">G</span> be the non-abelian group of order <span class="math inline">21</span>. Its commutator subgroup is the normal subgroup of order <span class="math inline">7</span>. Find the degrees of the irreducible representations of <span class="math inline">G</span> and the number of conjugacy classes.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>The one-dimensional representations factor through <span class="math inline">G/[G,G] \cong \mathbb{Z}/3</span>, so there are exactly <span class="math inline">3</span> of them. The other degrees are at least <span class="math inline">2</span>, and their squares sum to <span class="math inline">21 - 3 = 18</span>. The only way to write <span class="math inline">18</span> as a sum of squares of integers <span class="math inline">\ge 2</span> is <span class="math inline">9 + 9</span>, so there are two more, of degree <span class="math inline">3</span>. So the degrees are <span class="math inline">1, 1, 1, 3, 3</span> and <span class="math inline">G</span> has <span class="math inline">5</span> conjugacy classes.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-4">
+<p><span class="env-head"><span class="env-name">Exercise R1.4</span> <span class="level">Understanding</span></span> (Lecture 4.) Let <span class="math inline">V</span> be the standard two-dimensional representation of <span class="math inline">\mathfrak{S}_3</span>. Compute the characters of <span class="math inline">\mathrm{Sym}^2V</span> and <span class="math inline">\Lambda^2V</span> and decompose them. Relate the answer to the ammonia molecule.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>Using <span class="math inline">\chi_{\mathrm{Sym}^2V}(g) = \frac12(\chi(g)^2 + \chi(g^2))</span> and <span class="math inline">\chi_{\Lambda^2V}(g) = \frac12(\chi(g)^2 - \chi(g^2))</span> with <span class="math inline">\chi = (2, 0, -1)</span> on <span class="math inline">e</span>, <span class="math inline">(1\,2)</span>, <span class="math inline">(1\,2\,3)</span>, and <span class="math inline">g^2 = e, e, (1\,3\,2)</span>: <span class="math inline">\mathrm{Sym}^2V</span> has character <span class="math inline">(3, 1, 0)</span>, which is <span class="math inline">\mathbf{1} + \chi</span>, and <span class="math inline">\Lambda^2V</span> has character <span class="math inline">(1, -1, 1)</span>, which is <span class="math inline">\mathop{\mathrm{sgn}}</span>. In the language of ammonia, <span class="math inline">E\otimes E \cong A_1 \oplus A_2 \oplus E</span>, with <span class="math inline">\mathrm{Sym}^2E = A_1 \oplus E</span>. For instance, the first overtone of a doubly degenerate vibration splits into pieces of types <span class="math inline">A_1</span> and <span class="math inline">E</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-5">
+<p><span class="env-head"><span class="env-name">Exercise R1.5</span> <span class="level">Understanding</span></span> (Lectures 5 and 6.) Let <span class="math inline">\omega</span> be a non-trivial character of <span class="math inline">\mathfrak{A}_3 \cong \mathbb{Z}/3</span>. Compute the character of <span class="math inline">\mathop{\mathrm{Ind}}_{\mathfrak{A}_3}^{\mathfrak{S}_3}\omega</span> and identify the representation. Use Frobenius reciprocity to find the restriction of each irreducible representation of <span class="math inline">\mathfrak{S}_3</span> to <span class="math inline">\mathfrak{A}_3</span>.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>The induced character vanishes off <span class="math inline">\mathfrak{A}_3</span>, which is normal. At <span class="math inline">e</span> it is <span class="math inline">2</span>, and at a <span class="math inline">3</span>-cycle <span class="math inline">\sigma</span> it is <span class="math inline">\omega(\sigma) + \omega(\sigma^{-1}) = 2\cos(2\pi/3) = -1</span>. So it is <span class="math inline">(2, 0, -1)</span>, the standard representation <span class="math inline">\chi</span>. By Frobenius reciprocity, <span class="math inline">\langle \mathop{\mathrm{Res}}\chi, \omega \rangle = \langle \chi, \mathop{\mathrm{Ind}}\omega \rangle = 1</span>, and likewise for <span class="math inline">\bar\omega</span>, so <span class="math inline">\mathop{\mathrm{Res}}\chi = \omega \oplus \bar\omega</span>. The trivial and sign representations both restrict to the trivial character of <span class="math inline">\mathfrak{A}_3</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-6">
+<p><span class="env-head"><span class="env-name">Exercise R1.6</span> <span class="level">Understanding</span></span> (Lectures 7–9 and 12.) For <span class="math inline">\lambda = (3,2,1)</span>, compute <span class="math inline">f^\lambda</span> by the hook length formula and <span class="math inline">\chi^\lambda((1\,2))</span> by Frobenius’s formula for the character of a transposition (Lecture 12). Give a second reason why <span class="math inline">\chi^\lambda((1\,2)) = 0</span>, and find the random transposition eigenvalue <span class="math inline">s_\lambda</span>.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>The hook lengths are <span class="math inline">5, 3, 1</span> in the first row, <span class="math inline">3, 1</span> in the second and <span class="math inline">1</span> in the third, so <span class="math inline">f^\lambda = 720/45 = 16</span>. The contents are <span class="math inline">0, 1, 2, -1, 0, -2</span>, which sum to <span class="math inline">0</span>, so <span class="math inline">\chi^\lambda((1\,2)) = 0</span>. Second reason: <span class="math inline">\lambda</span> is self-conjugate, so <span class="math inline">S^{\lambda} \cong S^{\lambda} \otimes \mathop{\mathrm{sgn}}</span> (Lecture 7) and <span class="math inline">\chi^\lambda(\tau) = -\chi^\lambda(\tau)</span>. Finally, by the eigenvalue formula <span class="math inline">s_\lambda = \frac1n + \frac{2C(\lambda)}{n^2}</span> of Lecture 12, with <span class="math inline">C(\lambda)</span> the sum of the contents, <span class="math inline">s_\lambda = (6 + 2\cdot 0)/36 = \frac16</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-7">
+<p><span class="env-head"><span class="env-name">Exercise R1.7</span> <span class="level">Understanding</span></span> (Lecture 8.) Apply Robinson–Schensted insertion to the permutation <span class="math inline">\pi = 4\,1\,3\,5\,2</span> (in one-line notation) and find the pair of tableaux <span class="math inline">(P, Q)</span>. Check Schensted’s theorem: the first row of the common shape is the length of the longest increasing subsequence of <span class="math inline">\pi</span>, and its number of rows is the length of the longest decreasing subsequence.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>Inserting <span class="math inline">4</span>, then <span class="math inline">1</span> (bumps <span class="math inline">4</span> to row <span class="math inline">2</span>), then <span class="math inline">3</span>, then <span class="math inline">5</span>, then <span class="math inline">2</span> (bumps <span class="math inline">3</span> from row <span class="math inline">1</span>, which bumps <span class="math inline">4</span> from row <span class="math inline">2</span> to row <span class="math inline">3</span>) gives <span class="math-display-figs"><span class="math inline">\displaystyle P = </span><img class="fig-inline" src="../figs/b6bfc1593563.svg" alt="Young tableau with rows: 1 2 5; 3; 4" style="width:3.30em"><span class="math inline">\displaystyle \,, \qquad Q = </span><img class="fig-inline" src="../figs/dec7495d4d69.svg" alt="Young tableau with rows: 1 3 4; 2; 5" style="width:3.30em"><span class="math inline">\displaystyle \,,</span></span> of shape <span class="math inline">(3,1,1)</span>. The longest increasing subsequences, such as <span class="math inline">1\,3\,5</span>, have length <span class="math inline">3 = \lambda_1</span>, and the longest decreasing subsequences, such as <span class="math inline">4\,3\,2</span>, have length <span class="math inline">3 = \ell(\lambda)</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-8">
+<p><span class="env-head"><span class="env-name">Exercise R1.8</span> <span class="level">Understanding</span></span> (Lectures 10 and 11.) Let <span class="math inline">V_m</span> denote the irreducible representation of <span class="math inline">\mathfrak{sl}_2</span> of highest weight <span class="math inline">m</span>. Use weights to show <span class="math inline">V_2 \otimes V_2 \cong V_4 \oplus V_2 \oplus V_0</span>. For the rotation group <span class="math inline">\mathrm{SO}(3)</span>, whose three-dimensional representation <span class="math inline">\mathbb{C}^3</span> corresponds to <span class="math inline">V_2</span>, identify the three summands of <span class="math inline">\mathbb{C}^3 \otimes \mathbb{C}^3</span>, viewed as <span class="math inline">3\times 3</span> matrices with <span class="math inline">g</span> acting by <span class="math inline">X \mapsto gXg^{T}</span>.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>The weights of <span class="math inline">V_2</span> are <span class="math inline">2</span>, <span class="math inline">0</span> and <span class="math inline">-2</span>, so the weights of <span class="math inline">V_2 \otimes V_2</span> are the nine sums <span class="math display">4,\ 2,\ 2,\ 0,\ 0,\ 0,\ -2,\ -2,\ -4 .</span> The highest weight <span class="math inline">4</span> gives a copy of <span class="math inline">V_4</span>, with weights <span class="math inline">4</span>, <span class="math inline">2</span>, <span class="math inline">0</span>, <span class="math inline">-2</span>, <span class="math inline">-4</span>. Removing these leaves <span class="math inline">2</span>, <span class="math inline">0</span>, <span class="math inline">0</span>, <span class="math inline">-2</span>, which are the weights of <span class="math inline">V_2 \oplus V_0</span>. Dimensions: <span class="math inline">9 = 5 + 3 + 1</span>. For <span class="math inline">\mathrm{SO}(3)</span>, the matrices split as scalar multiples of <span class="math inline">I</span> (fixed, since <span class="math inline">gIg^T = I</span>), antisymmetric matrices (<span class="math inline">3</span>-dimensional, and the map <span class="math inline">X \mapsto</span> the vector <span class="math inline">\omega</span> with <span class="math inline">Xv = \omega\times v</span> identifies them with <span class="math inline">\mathbb{C}^3</span>), and symmetric matrices of trace zero (<span class="math inline">5</span>-dimensional). These are the summands <span class="math inline">V_0</span>, <span class="math inline">V_2</span> and <span class="math inline">V_4</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-9">
+<p><span class="env-head"><span class="env-name">Exercise R1.9</span> <span class="level">Going further</span></span> (Lectures 4 and 10.) Let <span class="math inline">\chi</span> be the character of the defining representation <span class="math inline">\mathbb{C}^2</span> of <span class="math inline">\mathrm{SU}(2)</span>. Show that <span class="math inline">\int_{SU(2)}|\chi(g)|^4\,dg = 2</span> in two ways: by decomposing <span class="math inline">\mathbb{C}^2 \otimes \mathbb{C}^2</span> and using orthogonality of characters for compact groups, and by Weyl’s integration formula <span class="math inline">\int_{SU(2)}F\,dg = \frac2\pi\int_0^\pi F(\theta)\sin^2\theta\,d\theta</span> for class functions <span class="math inline">F</span>, where <span class="math inline">F(\theta)</span> is the value at <span class="math inline">\mathrm{diag}(e^{i\theta}, e^{-i\theta})</span>.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p>First way: <span class="math inline">\chi^2</span> is the character of <span class="math inline">\mathbb{C}^2\otimes\mathbb{C}^2 \cong V_2 \oplus V_0</span>, a sum of two non-isomorphic irreducibles, and <span class="math inline">\chi</span> is real, so <span class="math inline">\int|\chi|^4 = \langle \chi^2, \chi^2 \rangle = 1^2 + 1^2 = 2</span>. Second way: <span class="math inline">\chi(\theta) = 2\cos\theta</span>, and <span class="math inline">\frac2\pi\int_0^\pi 16\cos^4\theta\sin^2\theta\,d\theta = \frac{32}{\pi}\cdot\frac{\pi}{16} = 2</span>, using <span class="math inline">\int_0^\pi\cos^4\theta\sin^2\theta\,d\theta = \int_0^\pi(\cos^4\theta - \cos^6\theta)\,d\theta = \frac{3\pi}8 - \frac{5\pi}{16} = \frac\pi{16}</span>.</p>
+</div></details>
+</div>
+<div class="env env-exercise" id="ex-R1-10">
+<p><span class="env-head"><span class="env-name">Exercise R1.10</span> <span class="level">Going further</span></span> (Lectures 2, 4 and 12.) On <span class="math inline">\mathbb{Z}/n</span> let <span class="math inline">Q(1) = Q(-1) = \frac12</span>, the simple random walk on an <span class="math inline">n</span>-cycle. Compute <span class="math inline">\hat Q(k)</span>, and show that <span class="math inline">Q^{*k}</span> converges to uniform if and only if <span class="math inline">n</span> is odd. For the lazy walk <span class="math inline">Q&#39;(0) = \frac12</span>, <span class="math inline">Q&#39;(\pm1) = \frac14</span>, show that the eigenvalues are <span class="math inline">\cos^2(\pi k/n)</span>, and use the upper bound lemma and <span class="math inline">\cos x \le e^{-x^2/2}</span> for <span class="math inline">0 \le x \le \pi/2</span> to show <span class="math inline">\|Q&#39;^{*t} - U\| \le \frac12\bigl(2\sum_{m\ge 1}e^{-2\pi^2m^2t/n^2}\bigr)^{1/2}</span>, so that about <span class="math inline">n^2</span> steps suffice.</p>
+<details class="solution"><summary>Show solution</summary><div class="solution-body">
+<p><span class="math inline">\hat Q(k) = \frac12(\omega^k + \omega^{-k}) = \cos(2\pi k/n)</span>. By the convergence criterion of Lecture 12 (every function on an abelian group is a class function, and the walk converges if and only if every non-trivial eigenvalue has absolute value less than <span class="math inline">1</span>), <span class="math inline">Q^{*k} \to U</span> iff <span class="math inline">|\cos(2\pi k/n)| &lt; 1</span> for <span class="math inline">k = 1, \ldots, n-1</span>, which fails only when <span class="math inline">2\pi k/n = \pi</span>, that is, <span class="math inline">n</span> even and <span class="math inline">k = n/2</span>: then the walk alternates between even and odd residues. For the lazy walk, <span class="math inline">\hat{Q&#39;}(k) = \frac12 + \frac12\cos(2\pi k/n) = \cos^2(\pi k/n)</span>. By the upper bound lemma, <span class="math inline">4\|Q&#39;^{*t} - U\|^2 \le \sum_{k=1}^{n-1}\cos^{4t}(\pi k/n)</span>. The terms for <span class="math inline">k</span> and <span class="math inline">n - k</span> are equal, and for <span class="math inline">1 \le k \le n/2</span>, <span class="math inline">\cos^{4t}(\pi k/n) \le e^{-2t\pi^2k^2/n^2}</span>. Hence the sum is at most <span class="math inline">2\sum_{m \ge 1}e^{-2\pi^2m^2t/n^2}</span>. For <span class="math inline">t = cn^2</span> this is at most <span class="math inline">2\sum_m e^{-2\pi^2 cm} = 2/(e^{2\pi^2c} - 1)</span>, which is small once <span class="math inline">c</span> is moderately large.</p>
+</div></details>
+</div>
+
+
+</article>
+<nav class="prev-next" aria-label="Previous and next lecture">
+<a class="prev" href="lec12.html"><span>Previous</span>Lecture 12. Applications</a>
+<a class="next" href="lec13.html"><span>Next</span>Lecture 13. Semisimple algebras</a>
+</nav>
+</main>
+</div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>© 2026 Keith McNulty. All rights reserved.</span>
+    <a href="../rights.html">Rights and licence</a>
+    <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
+    <span class="version">Draft version 0.1, 18 December 2026</span>
+  </div>
+</footer>
+</body>
+</html>
