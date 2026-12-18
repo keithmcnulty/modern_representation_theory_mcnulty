@@ -118,7 +118,7 @@ h1, h2, h3, h4 { font-weight: 600; line-height: 1.2; color: var(--ink); }
 .part { padding-top: 24px; }
 .part h2 { font-size: 28px; margin-bottom: 4px; }
 .part-label { font-family: var(--sans); font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ochre-text); display: block; margin-bottom: 4px; }
-.part-level { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-top: 0; }
+.part-range { font-family: var(--sans); font-size: 14px; color: var(--muted); margin-top: 0; }
 .lecture-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
 .lecture-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
 .lec-num { font-family: var(--sans); font-weight: 600; width: 2em; color: var(--muted); }
