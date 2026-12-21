@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Book 2. Geometric Methods and Research Frontiers · Modern Representation Theory</title>
-<meta name="description" content="The second book takes a reader who has finished the first to the point where they can choose a research problem. It develops the geometric and categorical methods behind the great results of the last fifty years, then surveys the frontier and closes with a list of the open problems that direct the field today.">
+<title>Book 2. The Core Theory · Modern Representation Theory</title>
+<meta name="description" content="The second of four books develops the core theory that every representation theorist uses. It takes the characters and symmetric groups of the first book into positive characteristic, into Lie theory and into the geometry of flag varieties, and ends with the Hecke algebras, quantum groups and affine algebras on which the last two books build.">
 <meta name="author" content="Keith McNulty">
 <link rel="canonical" href="https://mrt.keithmcnulty.org/book2/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Modern Representation Theory">
-<meta property="og:title" content="Book 2. Geometric Methods and Research Frontiers · Modern Representation Theory">
-<meta property="og:description" content="The second book takes a reader who has finished the first to the point where they can choose a research problem. It develops the geometric and categorical methods behind the great results of the last fifty years, then surveys the frontier and closes with a list of the open problems that direct the field today.">
+<meta property="og:title" content="Book 2. The Core Theory · Modern Representation Theory">
+<meta property="og:description" content="The second of four books develops the core theory that every representation theorist uses. It takes the characters and symmetric groups of the first book into positive characteristic, into Lie theory and into the geometry of flag varieties, and ends with the Hecke algebras, quantum groups and affine algebras on which the last two books build.">
 <meta property="og:url" content="https://mrt.keithmcnulty.org/book2/">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://mrt.keithmcnulty.org/assets/card-book2.png">
@@ -18,7 +18,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Modern Representation Theory, with a Young diagram of six coloured squares">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "@id": "https://mrt.keithmcnulty.org/book2/#book", "name": "Modern Representation Theory, Book 2: Geometric Methods and Research Frontiers", "url": "https://mrt.keithmcnulty.org/book2/", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "bookFormat": "https://schema.org/EBook", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "image": "https://mrt.keithmcnulty.org/img/book2-cover.png", "about": "Representation theory", "description": "The second book takes a reader who has finished the first to the point where they can choose a research problem. It develops the geometric and categorical methods behind the great results of the last fifty years, then surveys the frontier and closes with a list of the open problems that direct the field today."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "@id": "https://mrt.keithmcnulty.org/book2/#book", "name": "Modern Representation Theory, Book 2: The Core Theory", "url": "https://mrt.keithmcnulty.org/book2/", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "bookFormat": "https://schema.org/EBook", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "image": "https://mrt.keithmcnulty.org/img/book2-cover.png", "about": "Representation theory", "description": "The second of four books develops the core theory that every representation theorist uses. It takes the characters and symmetric groups of the first book into positive characteristic, into Lie theory and into the geometry of flag varieties, and ends with the Hecke algebras, quantum groups and affine algebras on which the last two books build."}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -35,41 +35,39 @@
 <header class="site-header">
   <nav class="site-nav" aria-label="Main">
     <a class="brand" href="../index.html"><svg class="logo" width="28" height="28" viewBox="0 0 96 96" aria-hidden="true"><rect x="0" y="0" width="30" height="30" fill="#16213E"/><rect x="33" y="0" width="30" height="30" fill="#16213E"/><rect x="66" y="0" width="30" height="30" fill="#16213E"/><rect x="0" y="33" width="30" height="30" fill="#E0A526"/><rect x="33" y="33" width="30" height="30" fill="#E0A526"/><rect x="0" y="66" width="30" height="30" fill="#1C7C7A"/></svg><span>Modern Representation Theory</span></a>
-    <div class="nav-links"><a href="../book1/index.html">Book 1</a><a href="../book2/index.html" aria-current="page">Book 2</a><a href="../downloads.html">Downloads</a><a href="../about.html">About</a><a href="../rights.html">Licence</a></div>
+    <div class="nav-links"><a href="../book1/index.html">Book 1</a><a href="../book2/index.html" aria-current="page">Book 2</a><a href="../book3/index.html">Book 3</a><a href="../book4/index.html">Book 4</a><a href="../downloads.html">Downloads</a><a href="../about.html">About</a><a href="../rights.html">Licence</a></div>
   </nav>
 </header>
 <main id="content" class="book">
 <section class="book-hero">
-  <img class="cover" src="../img/book2-cover.png" alt="Front cover of Book 2: Geometric Methods and Research Frontiers" width="300" height="424">
+  <img class="cover" src="../img/book2-cover.png" alt="Front cover of Book 2: The Core Theory" width="300" height="424">
   <div class="book-intro">
     <p class="eyebrow">Book 2</p>
-    <h1>Geometric Methods and Research Frontiers</h1>
-    <p class="subtitle">Lectures 29–44: from perverse sheaves to open problems</p>
-    <p class="question">How did intersection cohomology prove a conjecture about polynomials, and why did a computer search in 2017 overturn a conjecture that had stood since 1980?</p>
-    <p>The second book takes a reader who has finished the first to the point where they can choose a research problem. It develops the geometric and categorical methods behind the great results of the last fifty years, then surveys the frontier and closes with a list of the open problems that direct the field today.</p>
+    <h1>The Core Theory</h1>
+    <p class="subtitle">Lectures 13–28: from modular theory to quantum groups</p>
+    <p class="question">Why do the Dynkin diagrams that classify the simple Lie algebras return, in their simply laced form, as exactly the quivers with finitely many indecomposable representations?</p>
+    <p>The second of four books develops the core theory that every representation theorist uses. It takes the characters and symmetric groups of the first book into positive characteristic, into Lie theory and into the geometry of flag varieties, and ends with the Hecke algebras, quantum groups and affine algebras on which the last two books build.</p>
     <p class="status">16 of 16 lectures are available.</p>
-    <div class="downloads"><a class="button" href="../pdf/book2.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Download Book 2 (PDF, 397 pages, 3.2 MB)</a><a class="button secondary" href="lec29.html">Start reading</a></div>
+    <div class="downloads"><a class="button" href="../pdf/book2.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Download Book 2 (PDF, 374 pages, 3.1 MB)</a><a class="button secondary" href="lec13.html">Start reading</a></div>
   </div>
 </section>
-<section class="part"><h2><span class="part-label">Part III</span> Geometric and categorical methods</h2><p class="part-range">Lectures 29–38</p><ol class="lecture-list">
-<li><span class="lec-num">29</span><a class="lec-title" href="lec29.html">Toolbox: sheaves and D-modules</a><a class="pdf-link" href="../pdf/book2-lec29.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec29-slides.pdf">Slides</a></li>
-<li><span class="lec-num">30</span><a class="lec-title" href="lec30.html">Perverse sheaves</a><a class="pdf-link" href="../pdf/book2-lec30.pdf">PDF, 25 pages</a> <a class="pdf-link" href="../pdf/book2-lec30-slides.pdf">Slides</a></li>
-<li><span class="lec-num">31</span><a class="lec-title" href="lec31.html">Localisation</a><a class="pdf-link" href="../pdf/book2-lec31.pdf">PDF, 24 pages</a> <a class="pdf-link" href="../pdf/book2-lec31-slides.pdf">Slides</a></li>
-<li><span class="lec-num">32</span><a class="lec-title" href="lec32.html">The Springer correspondence</a><a class="pdf-link" href="../pdf/book2-lec32.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec32-slides.pdf">Slides</a></li>
-<li><span class="lec-num">33</span><a class="lec-title" href="lec33.html">Convolution algebras</a><a class="pdf-link" href="../pdf/book2-lec33.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec33-slides.pdf">Slides</a></li>
-<li><span class="lec-num">34</span><a class="lec-title" href="lec34.html">Geometric Satake</a><a class="pdf-link" href="../pdf/book2-lec34.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec34-slides.pdf">Slides</a></li>
-<li><span class="lec-num">35</span><a class="lec-title" href="lec35.html">Soergel bimodules</a><a class="pdf-link" href="../pdf/book2-lec35.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec35-slides.pdf">Slides</a></li>
-<li><span class="lec-num">36</span><a class="lec-title" href="lec36.html">Algebraic groups in characteristic p</a><a class="pdf-link" href="../pdf/book2-lec36.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec36-slides.pdf">Slides</a></li>
-<li><span class="lec-num">37</span><a class="lec-title" href="lec37.html">Categorification</a><a class="pdf-link" href="../pdf/book2-lec37.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec37-slides.pdf">Slides</a></li>
-<li><span class="lec-num">38</span><a class="lec-title" href="lec38.html">Quiver varieties and symplectic singularities</a><a class="pdf-link" href="../pdf/book2-lec38.pdf">PDF, 27 pages</a> <a class="pdf-link" href="../pdf/book2-lec38-slides.pdf">Slides</a></li>
-</ol></section>
-<section class="part"><h2><span class="part-label">Part IV</span> Research frontiers</h2><p class="part-range">Lectures 39–44</p><ol class="lecture-list">
-<li><span class="lec-num">39</span><a class="lec-title" href="lec39.html">Local–global conjectures for finite groups</a><a class="pdf-link" href="../pdf/book2-lec39.pdf">PDF, 28 pages</a> <a class="pdf-link" href="../pdf/book2-lec39-slides.pdf">Slides</a></li>
-<li><span class="lec-num">40</span><a class="lec-title" href="lec40.html">Positivity problems in algebraic combinatorics</a><a class="pdf-link" href="../pdf/book2-lec40.pdf">PDF, 29 pages</a> <a class="pdf-link" href="../pdf/book2-lec40-slides.pdf">Slides</a></li>
-<li><span class="lec-num">41</span><a class="lec-title" href="lec41.html">Modular representation theory and geometry</a><a class="pdf-link" href="../pdf/book2-lec41.pdf">PDF, 27 pages</a> <a class="pdf-link" href="../pdf/book2-lec41-slides.pdf">Slides</a></li>
-<li><span class="lec-num">42</span><a class="lec-title" href="lec42.html">The Langlands program for representation theorists</a><a class="pdf-link" href="../pdf/book2-lec42.pdf">PDF, 27 pages</a> <a class="pdf-link" href="../pdf/book2-lec42-slides.pdf">Slides</a></li>
-<li><span class="lec-num">43</span><a class="lec-title" href="lec43.html">Cluster algebras and categories</a><a class="pdf-link" href="../pdf/book2-lec43.pdf">PDF, 27 pages</a> <a class="pdf-link" href="../pdf/book2-lec43-slides.pdf">Slides</a></li>
-<li><span class="lec-num">44</span><a class="lec-title" href="lec44.html">Problems directing the field</a><a class="pdf-link" href="../pdf/book2-lec44.pdf">PDF, 33 pages</a> <a class="pdf-link" href="../pdf/book2-lec44-slides.pdf">Slides</a></li>
+<section class="part"><h2>Contents</h2><p class="part-range">Lectures 13–28</p><ol class="lecture-list">
+<li><span class="lec-num">13</span><a class="lec-title" href="lec13.html">Semisimple algebras</a><a class="pdf-link" href="../pdf/book2-lec13.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec13-slides.pdf">Slides</a></li>
+<li><span class="lec-num">14</span><a class="lec-title" href="lec14.html">Modular representations I</a><a class="pdf-link" href="../pdf/book2-lec14.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec14-slides.pdf">Slides</a></li>
+<li><span class="lec-num">15</span><a class="lec-title" href="lec15.html">Modular representations II</a><a class="pdf-link" href="../pdf/book2-lec15.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec15-slides.pdf">Slides</a></li>
+<li><span class="lec-num">16</span><a class="lec-title" href="lec16.html">Lie algebras and root systems</a><a class="pdf-link" href="../pdf/book2-lec16.pdf">PDF, 23 pages</a> <a class="pdf-link" href="../pdf/book2-lec16-slides.pdf">Slides</a></li>
+<li><span class="lec-num">17</span><a class="lec-title" href="lec17.html">Highest weight theory</a><a class="pdf-link" href="../pdf/book2-lec17.pdf">PDF, 25 pages</a> <a class="pdf-link" href="../pdf/book2-lec17-slides.pdf">Slides</a></li>
+<li><span class="lec-num">18</span><a class="lec-title" href="lec18.html">Category O</a><a class="pdf-link" href="../pdf/book2-lec18.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec18-slides.pdf">Slides</a></li>
+<li><span class="lec-num">19</span><a class="lec-title" href="lec19.html">Schur–Weyl duality</a><a class="pdf-link" href="../pdf/book2-lec19.pdf">PDF, 24 pages</a> <a class="pdf-link" href="../pdf/book2-lec19-slides.pdf">Slides</a></li>
+<li><span class="lec-num">20</span><a class="lec-title" href="lec20.html">Littlewood–Richardson and crystals</a><a class="pdf-link" href="../pdf/book2-lec20.pdf">PDF, 27 pages</a> <a class="pdf-link" href="../pdf/book2-lec20-slides.pdf">Slides</a></li>
+<li><span class="lec-num">21</span><a class="lec-title" href="lec21.html">Quivers</a><a class="pdf-link" href="../pdf/book2-lec21.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec21-slides.pdf">Slides</a></li>
+<li><span class="lec-num">22</span><a class="lec-title" href="lec22.html">Algebraic groups</a><a class="pdf-link" href="../pdf/book2-lec22.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec22-slides.pdf">Slides</a></li>
+<li><span class="lec-num">23</span><a class="lec-title" href="lec23.html">Flag varieties and Schubert calculus</a><a class="pdf-link" href="../pdf/book2-lec23.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec23-slides.pdf">Slides</a></li>
+<li><span class="lec-num">24</span><a class="lec-title" href="lec24.html">Hecke algebras and Kazhdan–Lusztig polynomials</a><a class="pdf-link" href="../pdf/book2-lec24.pdf">PDF, 25 pages</a> <a class="pdf-link" href="../pdf/book2-lec24-slides.pdf">Slides</a></li>
+<li><span class="lec-num">25</span><a class="lec-title" href="lec25.html">Finite groups of Lie type</a><a class="pdf-link" href="../pdf/book2-lec25.pdf">PDF, 24 pages</a> <a class="pdf-link" href="../pdf/book2-lec25-slides.pdf">Slides</a></li>
+<li><span class="lec-num">26</span><a class="lec-title" href="lec26.html">Real and p-adic groups</a><a class="pdf-link" href="../pdf/book2-lec26.pdf">PDF, 27 pages</a> <a class="pdf-link" href="../pdf/book2-lec26-slides.pdf">Slides</a></li>
+<li><span class="lec-num">27</span><a class="lec-title" href="lec27.html">Quantum groups</a><a class="pdf-link" href="../pdf/book2-lec27.pdf">PDF, 24 pages</a> <a class="pdf-link" href="../pdf/book2-lec27-slides.pdf">Slides</a></li>
+<li><span class="lec-num">28</span><a class="lec-title" href="lec28.html">Kac–Moody and affine algebras</a><a class="pdf-link" href="../pdf/book2-lec28.pdf">PDF, 26 pages</a> <a class="pdf-link" href="../pdf/book2-lec28-slides.pdf">Slides</a></li>
 </ol></section>
 </main>
 <footer class="site-footer">

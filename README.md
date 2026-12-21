@@ -1,6 +1,6 @@
 # Modern Representation Theory
 
-The website of *Modern Representation Theory*, a lecture course in two books by Keith McNulty:
+The website of *Modern Representation Theory*, a lecture course in four books by Keith McNulty:
 <https://mrt.keithmcnulty.org/>
 
 This repository holds only the published website, in `docs/`. It is
