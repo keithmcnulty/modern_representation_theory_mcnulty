@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec27.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 27. Quantum groups", "url": "https://mrt.keithmcnulty.org/book1/lec27.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec27.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 27. Quantum groups", "url": "https://mrt.keithmcnulty.org/book1/lec27.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec27.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -105,7 +105,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec27.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 27 (PDF, 24 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec27-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec27-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -117,7 +117,7 @@
 <p><span class="env-head"><span class="env-name">Theorem A</span>.</span> The quantum group <span class="math inline">U_q(\mathfrak{sl}_2)</span> is a Hopf algebra over <span class="math inline">\mathbb{Q}(q)</span>. For each <span class="math inline">n \ge 0</span> it has a simple module <span class="math inline">V_q(n)</span> of dimension <span class="math inline">n+1</span>, deforming the module <span class="math inline">V(n)</span> of Lecture 11, and every finite-dimensional simple module of type <span class="math inline">1</span> is isomorphic to exactly one <span class="math inline">V_q(n)</span>. Moreover <span class="math inline">V_q(m) \otimes V_q(n) \cong \bigoplus_{j=0}^{\min(m,n)} V_q(m+n-2j)</span>.</p>
 </div>
 <div class="env env-theoremB env-plain" id="theoremB">
-<p><span class="env-head"><span class="env-name">Theorem B</span>.</span> Let <span class="math inline">V = V_q(1)</span>. There is a <span class="math inline">U_q(\mathfrak{sl}_2)</span>-module automorphism <span class="math inline">\check{R}</span> of <span class="math inline">V \otimes V</span> with <span class="math inline">(\check{R}- q)(\check{R}+ q^{-1}) = 0</span> which satisfies the braid relation <span class="math inline">\check{R}_1\check{R}_2\check{R}_1 = \check{R}_2\check{R}_1\check{R}_2</span> on <span class="math inline">V^{\otimes 3}</span>. Hence the braid group <span class="math inline">B_n</span> acts on <span class="math inline">V^{\otimes n}</span> by <span class="math inline">U_q(\mathfrak{sl}_2)</span>-module maps, through the Temperley–Lieb algebra.</p>
+<p><span class="env-head"><span class="env-name">Theorem B</span>.</span> Let <span class="math inline">V = V_q(1)</span>. There is a <span class="math inline">U_q(\mathfrak{sl}_2)</span>-module automorphism <span class="math inline">\check{R}</span> of <span class="math inline">V \otimes V</span> with <span class="math inline">(\check{R}- q)(\check{R}+ q^{-1}) = 0</span> which satisfies the braid relation <span class="math inline">\check{R}_1\check{R}_2\check{R}_1 = \check{R}_2\check{R}_1\check{R}_2</span> on <span class="math inline">V^{\otimes 3}</span>, where <span class="math inline">\check{R}_1 = \check{R}\otimes 1</span> and <span class="math inline">\check{R}_2 = 1 \otimes \check{R}</span>. Hence the braid group <span class="math inline">B_n</span> acts on <span class="math inline">V^{\otimes n}</span> by <span class="math inline">U_q(\mathfrak{sl}_2)</span>-module maps, through the Temperley–Lieb algebra.</p>
 </div>
 <div class="env env-theoremC env-plain" id="theoremC">
 <p><span class="env-head"><span class="env-name">Theorem C</span>.</span> The Kauffman bracket, corrected by the writhe, is an invariant of oriented links. The resulting Jones polynomial distinguishes the right-handed trefoil from its mirror image.</p>
@@ -594,7 +594,7 @@ A^{-2}U_1 + U_1U_2</span>. Squaring, and using <span class="math inline">U_i^2 =
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

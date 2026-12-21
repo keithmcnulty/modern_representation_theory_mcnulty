@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec04.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 4. Characters", "url": "https://mrt.keithmcnulty.org/book1/lec04.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec04.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 4. Characters", "url": "https://mrt.keithmcnulty.org/book1/lec04.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec04.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -107,7 +107,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec04.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 4 (PDF, 27 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec04-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec04-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -115,7 +115,7 @@
 <p>The order of events is the reverse of the order in which the subject is now taught. Frobenius defined characters first, through the arithmetic of conjugacy classes and the factors of <span class="math inline">\Theta_G</span>. Only in 1897 did he introduce matrix representations and show that his characters are their traces <span class="cite">[<a href="#ref-Frobenius1897">4</a>]</span>. The proofs we give, which rest on Schur’s lemma, are due to his student Issai Schur in 1905 <span class="cite">[<a href="#ref-Schur1905">11</a>]</span>. With hindsight, the character is the single most efficient invariant of a representation: a handful of numbers, one for each conjugacy class, that determine the representation up to isomorphism.</p>
 <p>This lecture proves three theorems. Throughout, <span class="math inline">G</span> is a finite group and all representations are on finite-dimensional complex vector spaces.</p>
 <div class="env env-theoremA env-plain" id="theoremA">
-<p><span class="env-head"><span class="env-name">Theorem A</span> (Orthogonality).</span> For representations <span class="math inline">V</span> and <span class="math inline">W</span> of <span class="math inline">G</span>, we have <span class="math inline">\dim \mathop{\mathrm{Hom}}_G(V,W) = \langle \chi_V, \chi_W \rangle</span>. Consequently the irreducible characters are orthonormal, a representation is determined up to isomorphism by its character, and <span class="math inline">V</span> is irreducible if and only if <span class="math inline">\langle \chi_V, \chi_V \rangle = 1</span>.</p>
+<p><span class="env-head"><span class="env-name">Theorem A</span> (Orthogonality).</span> For representations <span class="math inline">V</span> and <span class="math inline">W</span> of <span class="math inline">G</span>, we have <span class="math inline">\dim \mathop{\mathrm{Hom}}_G(V,W) = \langle \chi_V, \chi_W \rangle</span>, where <span class="math inline">\langle \phi, \psi \rangle = \frac{1}{|G|}\sum_{g \in G}\phi(g)\overline{\psi(g)}</span>. Consequently the irreducible characters are orthonormal, a representation is determined up to isomorphism by its character, and <span class="math inline">V</span> is irreducible if and only if <span class="math inline">\langle \chi_V, \chi_V \rangle = 1</span>.</p>
 </div>
 <div class="env env-theoremB env-plain" id="theoremB">
 <p><span class="env-head"><span class="env-name">Theorem B</span> (Completeness).</span> The irreducible characters form an orthonormal basis of the space of class functions on <span class="math inline">G</span>. In particular, the number of irreducible representations of <span class="math inline">G</span> equals the number of conjugacy classes of <span class="math inline">G</span>.</p>
@@ -680,7 +680,7 @@ sage: sum(psi.degree()^2 for psi in H.irreducible_characters())
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

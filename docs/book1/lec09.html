@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec09.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 9. Symmetric functions", "url": "https://mrt.keithmcnulty.org/book1/lec09.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec09.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 9. Symmetric functions", "url": "https://mrt.keithmcnulty.org/book1/lec09.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec09.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -105,7 +105,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec09.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 9 (PDF, 27 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec09-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec09-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -125,6 +125,7 @@
 <div class="env env-theoremC env-plain" id="theoremC">
 <p><span class="env-head"><span class="env-name">Theorem C</span> (The Murnaghan–Nakayama rule).</span> For <span class="math inline">r \ge 1</span> and any partition <span class="math inline">\mu</span>, <span class="math inline">p_r s_\mu = \sum_\lambda (-1)^{\operatorname{ht}(\lambda/\mu)} s_\lambda</span>, summed over the <span class="math inline">\lambda</span> such that <span class="math inline">\lambda/\mu</span> is a border strip of size <span class="math inline">r</span>. Hence <span class="math inline">\chi^\lambda(\rho)</span> is a signed count of ways to peel <span class="math inline">\lambda</span> into border strips of sizes <span class="math inline">\rho_1, \rho_2, \ldots</span>.</p>
 </div>
+<p>Here <span class="math inline">p_r = x_1^r + x_2^r + \cdots</span> is the <span class="math inline">r</span>th power sum and <span class="math inline">p_\mu = p_{\mu_1}p_{\mu_2}\cdots</span>; the inner product is the Hall inner product of <a class="xref" href="#sec-9-4">Section 9.4</a>, for which the Schur functions are orthonormal; and the height <span class="math inline">\operatorname{ht}(\lambda/\mu)</span> of a border strip is the number of rows it occupies minus one.</p>
 <p>Theorem A is algebra and combinatorics in equal measure: one equality is a determinant manipulation, the other is a beautiful counting argument with non-intersecting lattice paths. Theorem B is where representation theory enters, and Theorem C turns Frobenius’s formula into an efficient algorithm. Throughout, <span class="math inline">\mathfrak{S}_3</span> is our running example.</p>
 <h2 id="sec-9-1"><span class="secnum">9.1</span> The ring of symmetric functions</h2>
 <p>Let <span class="math inline">N \ge 1</span>. The symmetric group <span class="math inline">\mathfrak{S}_N</span> acts on the polynomial ring <span class="math inline">\mathbb{Z}[x_1, \ldots, x_N]</span> by permuting the variables: <span class="math inline">(w f)(x_1, \ldots, x_N) = f(x_{w(1)}, \ldots, x_{w(N)})</span>. A polynomial fixed by every <span class="math inline">w</span> is <em>symmetric</em>. The symmetric polynomials form a subring <span class="math inline">\Lambda_N</span>, graded by degree: <span class="math inline">\Lambda_N = \bigoplus_{n \ge 0} \Lambda_N^n</span>.</p>
@@ -645,7 +646,7 @@ h_3h_1 &amp;= m_{(4)} + 2m_{(3,1)} + 2m_{(2,2)} + 3m_{(2,1,1)} + 4m_{(1^4)},
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

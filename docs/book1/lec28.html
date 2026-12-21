@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec28.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 28. Kac–Moody and affine algebras", "url": "https://mrt.keithmcnulty.org/book1/lec28.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec28.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 28. Kac–Moody and affine algebras", "url": "https://mrt.keithmcnulty.org/book1/lec28.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec28.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -106,7 +106,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec28.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 28 (PDF, 26 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec28-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec28-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -116,7 +116,7 @@
 <p>This lecture builds these algebras and proves three theorems.</p>
 <div class="env env-theoremA env-plain" id="theoremA">
 <p><span class="env-head"><span class="env-name">Theorem A</span> (Weyl–Kac character formula).</span> Let <span class="math inline">\mathfrak{g}= \mathfrak{g}(A)</span> be the Kac–Moody algebra of a symmetrisable generalised Cartan matrix <span class="math inline">A</span>, and <span class="math inline">\Lambda</span> a dominant integral weight. Then the character of the irreducible highest weight module <span class="math inline">L(\Lambda)</span> is <span class="math display">\mathop{\mathrm{ch}}L(\Lambda) = \frac{\sum_{w\in W}\varepsilon(w)\,e^{w(\Lambda+\rho)-\rho}}
-{\prod_{\alpha\in\Delta_+}(1-e^{-\alpha})^{\operatorname{mult}\alpha}}.</span></p>
+{\prod_{\alpha\in\Delta_+}(1-e^{-\alpha})^{\operatorname{mult}\alpha}},</span> where <span class="math inline">W</span> is the Weyl group, <span class="math inline">\varepsilon(w) = (-1)^{\ell(w)}</span>, <span class="math inline">\Delta_+</span> is the set of positive roots, <span class="math inline">\operatorname{mult}\alpha = \dim\mathfrak{g}_\alpha</span>, and <span class="math inline">\rho</span> is a weight with <span class="math inline">\langle\rho, \alpha_i^\vee\rangle = 1</span> for every simple coroot <span class="math inline">\alpha_i^\vee</span>.</p>
 </div>
 <div class="env env-theoremB env-plain" id="theoremB">
 <p><span class="env-head"><span class="env-name">Theorem B</span> (Jacobi’s triple product).</span> In the ring <span class="math inline">\mathbb{Z}[z,z^{-1}][[q]]</span>, <span class="math display">\prod_{n\ge1}(1-q^n)(1-zq^{n-1})(1-z^{-1}q^n) = \sum_{m\in\mathbb{Z}}(-1)^m z^m q^{m(m-1)/2},</span> and this is the denominator identity of the affine Lie algebra <span class="math inline">\widehat{\mathfrak{sl}}_2</span>.</p>
@@ -557,7 +557,7 @@ k^2\delta</span> are exactly the orbit <span class="math inline">W\Lambda_0</spa
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

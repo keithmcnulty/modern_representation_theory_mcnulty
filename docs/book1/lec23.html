@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec23.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 23. Flag varieties and Schubert calculus", "url": "https://mrt.keithmcnulty.org/book1/lec23.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec23.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 23. Flag varieties and Schubert calculus", "url": "https://mrt.keithmcnulty.org/book1/lec23.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec23.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -105,7 +105,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec23.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 23 (PDF, 26 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec23-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec23-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -117,7 +117,7 @@
 </div>
 <div class="env env-theoremB env-plain" id="theoremB">
 <p><span class="env-head"><span class="env-name">Theorem B</span> (Schubert calculus on the Grassmannian).</span> The cohomology ring of the Grassmannian of <span class="math inline">k</span>-planes in <span class="math inline">\mathbb{C}^n</span> is <span class="math display">H^*(\mathrm{Gr}(k,n); \mathbb{Z}) \;\cong\; \Lambda_k \big/ \bigl(s_\lambda : \lambda \not\subseteq (n-k)^k\bigr),
-\qquad \sigma_\lambda \mapsto s_\lambda(x_1, \ldots, x_k).</span> Consequently <span class="math inline">\sigma_\lambda\sigma_\mu = \sum_\nu c^\nu_{\lambda\mu}\sigma_\nu</span>, summed over <span class="math inline">\nu</span> in the <span class="math inline">k \times (n-k)</span> box, where the <span class="math inline">c^\nu_{\lambda\mu}</span> are the Littlewood–Richardson coefficients.</p>
+\qquad \sigma_\lambda \mapsto s_\lambda(x_1, \ldots, x_k),</span> where <span class="math inline">\Lambda_k</span> is the ring of symmetric polynomials in <span class="math inline">x_1, \ldots, x_k</span> and <span class="math inline">\sigma_\lambda</span> is the Schubert class of <span class="math inline">\lambda</span> (<a class="xref" href="#sec-23-5">Section 23.5</a>). Consequently <span class="math inline">\sigma_\lambda\sigma_\mu = \sum_\nu c^\nu_{\lambda\mu}\sigma_\nu</span>, summed over <span class="math inline">\nu</span> in the <span class="math inline">k \times (n-k)</span> box, where the <span class="math inline">c^\nu_{\lambda\mu}</span> are the Littlewood–Richardson coefficients.</p>
 </div>
 <div class="env env-theoremC env-plain" id="theoremC">
 <p><span class="env-head"><span class="env-name">Theorem C</span> (Schubert polynomials of Grassmannian permutations).</span> If <span class="math inline">w \in \mathfrak{S}_n</span> has a single descent, at position <span class="math inline">k</span>, then its Schubert polynomial is the Schur polynomial <span class="math inline">\mathfrak{S}_w = s_\lambda(x_1, \ldots, x_k)</span> with <span class="math inline">\lambda = (w(k) - k, \ldots, w(2) - 2, w(1) - 1)</span>.</p>
@@ -561,7 +561,7 @@ x_1x_2, x_1^2x_2</span>; the sixth is <span class="math inline">x_1 + x_2</span>
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

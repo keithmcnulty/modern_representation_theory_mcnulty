@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec12.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 12. Applications", "url": "https://mrt.keithmcnulty.org/book1/lec12.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec12.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 12. Applications", "url": "https://mrt.keithmcnulty.org/book1/lec12.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec12.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -104,7 +104,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec12.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 12 (PDF, 29 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec12-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec12-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -115,8 +115,8 @@
 <p><span class="env-head"><span class="env-name">Theorem A</span> (Fourier inversion and Plancherel).</span> For a function <span class="math inline">f</span> on a finite group <span class="math inline">G</span>, the Fourier transform <span class="math inline">\hat f(\rho) = \sum_{g} f(g)\rho(g)</span> determines <span class="math inline">f</span> by <span class="math display">f(g) = \frac{1}{|G|}\sum_{\rho} d_\rho \,\mathrm{tr}\bigl(\rho(g^{-1})\hat f(\rho)\bigr),</span> the sum running over the irreducible representations <span class="math inline">\rho</span> of <span class="math inline">G</span>, of dimensions <span class="math inline">d_\rho</span>. Moreover <span class="math inline">\sum_g |f(g)|^2 = \frac{1}{|G|}\sum_\rho d_\rho\,\mathrm{tr}\bigl(\hat f(\rho)\hat f(\rho)^*\bigr)</span>.</p>
 </div>
 <div class="env env-theoremB env-plain" id="theoremB">
-<p><span class="env-head"><span class="env-name">Theorem B</span> (The upper bound lemma).</span> For a probability distribution <span class="math inline">Q</span> on <span class="math inline">G</span> and <span class="math inline">k \ge 1</span>, the distance from <span class="math inline">Q^{*k}</span> to the uniform distribution <span class="math inline">U</span> satisfies <span class="math display">4\,\|Q^{*k} - U\|^2 \;\le\; \sum_{\rho \ne \mathbf{1}} d_\rho\,
-\mathrm{tr}\bigl(\hat Q(\rho)^k\, (\hat Q(\rho)^*)^k\bigr).</span></p>
+<p><span class="env-head"><span class="env-name">Theorem B</span> (The upper bound lemma).</span> For a probability distribution <span class="math inline">Q</span> on <span class="math inline">G</span> and <span class="math inline">k \ge 1</span>, the total variation distance <span class="math inline">\|Q^{*k} - U\| = \max_{A \subseteq G}|Q^{*k}(A) - U(A)|</span> between <span class="math inline">Q^{*k}</span> and the uniform distribution <span class="math inline">U</span> satisfies <span class="math display">4\,\|Q^{*k} - U\|^2 \;\le\; \sum_{\rho \ne \mathbf{1}} d_\rho\,
+\mathrm{tr}\bigl(\hat Q(\rho)^k\, (\hat Q(\rho)^*)^k\bigr),</span> where the sum runs over the irreducible representations other than the trivial one, <span class="math inline">\mathbf{1}</span>.</p>
 </div>
 <div class="env env-theoremC env-plain" id="theoremC">
 <p><span class="env-head"><span class="env-name">Theorem C</span> (Random transpositions).</span> Shuffle <span class="math inline">n</span> cards by transposing two cards chosen independently and uniformly at random. If <span class="math inline">k \ge \frac12 n\log n + cn</span> with <span class="math inline">c \ge 2</span>, the deck is within total variation distance <span class="math inline">5e^{-2c}</span> of uniform. If <span class="math inline">k \le \frac12 n\log n - cn</span> with <span class="math inline">c &gt; 0</span>, it is at distance at least <span class="math inline">1 - 9e^{-2c}</span>.</p>
@@ -701,7 +701,7 @@ B_2 &amp; 1 &amp; -1 &amp; -1 &amp; 1
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

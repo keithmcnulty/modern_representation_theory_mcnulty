@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec26.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 26. Real and p-adic groups", "url": "https://mrt.keithmcnulty.org/book1/lec26.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec26.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 26. Real and p-adic groups", "url": "https://mrt.keithmcnulty.org/book1/lec26.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec26.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -108,7 +108,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec26.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 26 (PDF, 27 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec26-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec26-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -124,6 +124,7 @@
 <div class="env env-theoremC env-plain" id="theoremC">
 <p><span class="env-head"><span class="env-name">Theorem C</span>.</span> Let <span class="math inline">G = \mathrm{GL}_2(\mathbb{Q}_p)</span> with Borel subgroup <span class="math inline">B = TN</span>. The Jacquet module of the principal series <span class="math inline">i_B^G\chi</span> is an extension of <span class="math inline">\chi</span> by <span class="math inline">\chi^w</span>. As a consequence, <span class="math inline">i_B^G\chi</span> is irreducible unless <span class="math inline">\chi_1\chi_2^{-1} = |\cdot|^{\pm1}</span>, and every irreducible smooth representation of <span class="math inline">G</span> is either a subrepresentation of a principal series or supercuspidal.</p>
 </div>
+<p>An <span class="math inline">(\mathfrak{sl}_2, \mathrm{SO}(2))</span>-module is the algebraic shadow of a representation of <span class="math inline">\mathrm{SL}_2(\mathbb{R})</span>, defined in <a class="xref" href="#sec-26-2">Section 26.2</a>. The modules <span class="math inline">I(s,\epsilon)</span> and <span class="math inline">D_k^\pm</span> are constructed in <a class="xref" href="#sec-26-4">Section 26.4</a> and <a class="xref" href="#sec-26-5">Section 26.5</a>. In Theorem C, <span class="math inline">T</span> is the diagonal torus, <span class="math inline">\chi = \chi_1 \otimes \chi_2</span> is a smooth character of <span class="math inline">T</span>, <span class="math inline">\chi^w = \chi_2 \otimes \chi_1</span>, <span class="math inline">i_B^G\chi</span> is the representation induced from <span class="math inline">\chi</span>, and <span class="math inline">|\cdot|</span> is the <span class="math inline">p</span>-adic absolute value (<a class="xref" href="#sec-26-7">Section 26.7</a> and <a class="xref" href="#sec-26-8">Section 26.8</a>).</p>
 <p>Theorem A is proved completely: it is a piece of <span class="math inline">\mathfrak{sl}_2</span>-algebra in the spirit of Lecture 11. Theorem B is proved at the level of <span class="math inline">(\mathfrak{sl}_2,\mathrm{SO}(2))</span>-modules; the passage to Hilbert spaces rests on theorems of Harish-Chandra that we state. For Theorem C we prove the first statement and the dichotomy, and sketch the irreducibility criterion. Our running example is <span class="math inline">\mathfrak{sl}_2</span>, now in a basis adapted to the circle group <span class="math inline">\mathrm{SO}(2)</span>.</p>
 <h2 id="sec-26-1"><span class="secnum">26.1</span> Why infinite-dimensional representations?</h2>
 <p>Let <span class="math inline">G = \mathrm{SL}_2(\mathbb{R})</span>. By an exercise in Lecture 10, every finite-dimensional unitary representation of <span class="math inline">G</span> is trivial. So the interesting unitary representations of <span class="math inline">G</span> are infinite-dimensional, and they arise naturally.</p>
@@ -621,7 +622,7 @@ sage: [ratio(n, 3/2) for n in range(-4, 5, 2)]
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>

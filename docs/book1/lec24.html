@@ -24,7 +24,7 @@
 <meta name="citation_inbook_title" content="Modern Representation Theory, Book 1: Foundations and Core Theory">
 <meta name="citation_language" content="en">
 <meta name="citation_pdf_url" content="https://mrt.keithmcnulty.org/pdf/book1-lec24.pdf">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 24. Hecke algebras and Kazhdan–Lusztig polynomials", "url": "https://mrt.keithmcnulty.org/book1/lec24.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec24.pdf"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": ["LearningResource", "Chapter"], "name": "Lecture 24. Hecke algebras and Kazhdan–Lusztig polynomials", "url": "https://mrt.keithmcnulty.org/book1/lec24.html", "author": {"@type": "Person", "name": "Keith McNulty", "url": "https://keithmcnulty.org/"}, "inLanguage": "en-GB", "isAccessibleForFree": true, "license": "https://opensource.org/license/mit", "datePublished": "2026-12-18", "dateModified": "2026-12-21", "learningResourceType": "Lecture", "isPartOf": {"@type": "Book", "@id": "https://mrt.keithmcnulty.org/book1/#book", "name": "Modern Representation Theory, Book 1: Foundations and Core Theory"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://mrt.keithmcnulty.org/pdf/book1-lec24.pdf"}}</script>
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -105,7 +105,7 @@
 <div class="downloads">
 <a class="button" href="../pdf/book1-lec24.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Lecture 24 (PDF, 25 pages)</a>
 <a class="button secondary" href="../pdf/book1-lec24-slides.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (PDF)</a><a class="button secondary" href="../pdf/book1-lec24-slides-latex.zip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Slides (LaTeX)</a>
-<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 673 pages)</a>
+<a class="button secondary" href="../pdf/book1.pdf"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg>Book 1 (PDF, 675 pages)</a>
 </div>
 <article class="lecture-body">
 <h2 class="unnumbered" id="prologue">Prologue</h2>
@@ -117,7 +117,7 @@
 <p><span class="env-head"><span class="env-name">Theorem A</span> (Iwahori).</span> <span class="math inline">\mathop{\mathrm{End}}_G(\mathop{\mathrm{Ind}}_B^G \mathbf{1})</span> has a basis <span class="math inline">\{T_w : w \in \mathfrak{S}_n\}</span> with <span class="math inline">T_xT_y = T_{xy}</span> whenever <span class="math inline">\ell(xy) = \ell(x) + \ell(y)</span> and <span class="math inline">(T_s - q)(T_s + 1) = 0</span> for every simple transposition <span class="math inline">s</span>.</p>
 </div>
 <div class="env env-theoremB env-plain" id="theoremB">
-<p><span class="env-head"><span class="env-name">Theorem B</span> (Kazhdan–Lusztig).</span> In the Hecke algebra <span class="math inline">\mathcal{H}(W)</span> of a Coxeter group <span class="math inline">W</span> there is a unique basis <span class="math inline">\{\underline{H}_w\}</span> of elements fixed by the bar involution with <span class="math inline">\underline{H}_w \in H_w + \sum_{y &lt; w} v\mathbb{Z}[v]\,H_y</span>.</p>
+<p><span class="env-head"><span class="env-name">Theorem B</span> (Kazhdan–Lusztig).</span> In the Hecke algebra <span class="math inline">\mathcal{H}(W)</span> of a Coxeter group <span class="math inline">W</span>, with parameter <span class="math inline">v = q^{-1/2}</span> and standard basis <span class="math inline">H_w = v^{\ell(w)}T_w</span>, there is a unique basis <span class="math inline">\{\underline{H}_w\}</span> of elements fixed by the bar involution <span class="math inline">v \mapsto v^{-1}</span>, <span class="math inline">H_w \mapsto (H_{w^{-1}})^{-1}</span>, with <span class="math inline">\underline{H}_w \in H_w + \sum_{y &lt; w} v\mathbb{Z}[v]\,H_y</span>.</p>
 </div>
 <div class="env env-theoremC env-plain" id="theoremC">
 <p><span class="env-head"><span class="env-name">Theorem C</span>.</span> Every Kazhdan–Lusztig polynomial of <span class="math inline">\mathfrak{S}_3</span> is <span class="math inline">1</span>. In <span class="math inline">\mathfrak{S}_4</span> exactly six are not: <span class="math inline">P_{y,w} = 1 + q</span> for <span class="math inline">w = s_2s_1s_3s_2</span> with <span class="math inline">y \in \{e, s_2\}</span> and for <span class="math inline">w = s_1s_2s_3s_2s_1</span> with <span class="math inline">y \in \{e, s_1, s_3, s_1s_3\}</span>.</p>
@@ -552,7 +552,7 @@ H_w + \sum_{y&lt;w}v\mathbb{Z}[v]H_y</span>. Its coefficients define the Kazhdan
     <span>© 2026 Keith McNulty. MIT License.</span>
     <a href="../rights.html">Licence</a>
     <a href="https://github.com/keithmcnulty/modern_representation_theory_mcnulty/issues">Errata and corrections</a>
-    <span class="version">Draft version 0.1, 18 December 2026</span>
+    <span class="version">Draft version 0.1, 21 December 2026</span>
   </div>
 </footer>
 </body>
